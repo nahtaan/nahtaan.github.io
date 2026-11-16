@@ -13,9 +13,9 @@
 
 ## Documentation
 <div class="btn-stack">
-  <a class="btn" href="https://docs.google.com/document/d/14IpVAgtvTW-VySDZZ91nLe_F6KVWFkK8jDCQh6ML4Rg/preview" target="_blank" rel="noopener noreferrer">📄 View Requirements</a>
-  <a class="btn" href="https://docs.google.com/document/d/1c0PookPU0E4nHyjKli40XnWEMHVMcW0PJiwM9AjzJ8E/preview" target="_blank" rel="noopener noreferrer">📄 View Architecture</a>
-  <a class="btn" href="https://docs.google.com/document/d/17QsqZBJk5lkJZBxlZOVrqzM-xtfO4pfwxoGErWVZOjw/preview" target="_blank" rel="noopener noreferrer">📄 View Method Selection + Planning</a>
-  <a class="btn" href="https://docs.google.com/spreadsheets/d/1gUhd9DipQCDU7s2zUA-L1YTPA36NoJvUkig4YiQvZzk/edit?usp=sharing" target="_blank" rel="noopener noreferrer">📄 View Risk Assessment</a>
-  <a class="btn" href="https://docs.google.com/document/d/18TYwNB-Vn3r4Zv7bglqTQ2rgFyIilsu3FpdE1X5mti8/preview" target="_blank" rel="noopener noreferrer">📄 View Implementation</a>
+  <a class="btn" href="/Req1.pdf" target="_blank" rel="noopener noreferrer">📄 View Requirements</a>
+  <a class="btn" href="/Arch1.pdf" target="_blank" rel="noopener noreferrer">📄 View Architecture</a>
+  <a class="btn" href="/Plan1.pdf" target="_blank" rel="noopener noreferrer">📄 View Method Selection + Planning</a>
+  <a class="btn" href="/Risk1.pdf" target="_blank" rel="noopener noreferrer">📄 View Risk Assessment</a>
+  <a class="btn" href="/Impl1.pdf" target="_blank" rel="noopener noreferrer">📄 View Implementation</a>
 </div>
